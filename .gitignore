@@ -1,0 +1,39 @@
+# ===== 数据与模型权重 =====
+# 体积过大（单个 checkpoint ~455MB），且 AMASS / BABEL 受各自 license 限制
+# 不可再分发，请按 README 从官网自行下载。
+data/
+runs/
+runs_*/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ===== 编辑器 / 系统 =====
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== 本地运行产物 =====
+*.log
+train_log.json
+tmp_*/
+*_cache/
